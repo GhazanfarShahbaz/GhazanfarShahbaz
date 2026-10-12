@@ -30,9 +30,7 @@ Here are some ideas to get you started:
 <!--START_SECTION:waka-->
 
 ```txt
-JSON       1 min                 ████████████████████▒░░░░   81.65 %
-Markdown   0 secs                ███▓░░░░░░░░░░░░░░░░░░░░░   14.93 %
-Other      0 secs                █░░░░░░░░░░░░░░░░░░░░░░░░   03.41 %
+YAML   27 mins               █████████████████████████   100.00 %
 ```
 
 <!--END_SECTION:waka-->
