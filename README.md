@@ -39,8 +39,8 @@ YAML   27 mins               █████████████████
 
 #  Recent Activity 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/A-Somniatore/claude-conduit/pull/1) in [A-Somniatore/claude-conduit](https://github.com/A-Somniatore/claude-conduit)
-2. 💪 Opened PR [#1](https://github.com/A-Somniatore/claude-conduit/pull/1) in [A-Somniatore/claude-conduit](https://github.com/A-Somniatore/claude-conduit)
+1. ❗ Opened issue [#16](https://github.com/A-Somniatore/ObsidianWrapper/issues/16) in [A-Somniatore/ObsidianWrapper](https://github.com/A-Somniatore/ObsidianWrapper)
+2. ❗ Opened issue [#15](https://github.com/A-Somniatore/ObsidianWrapper/issues/15) in [A-Somniatore/ObsidianWrapper](https://github.com/A-Somniatore/ObsidianWrapper)
 3. 🎉 Merged PR [#1](https://github.com/GhazTools/FunctionTimer/pull/1) in [GhazTools/FunctionTimer](https://github.com/GhazTools/FunctionTimer)
 4. 🎉 Merged PR [#2](https://github.com/GhazTools/FunctionTimer/pull/2) in [GhazTools/FunctionTimer](https://github.com/GhazTools/FunctionTimer)
 5. 🎉 Merged PR [#3](https://github.com/GhazTools/FunctionTimer/pull/3) in [GhazTools/FunctionTimer](https://github.com/GhazTools/FunctionTimer)
