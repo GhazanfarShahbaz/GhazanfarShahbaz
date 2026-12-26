@@ -39,7 +39,7 @@ No activity tracked
 
 #  Recent Activity 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#16](https://github.com/A-Somniatore/ObsidianWrapper/issues/16) in [A-Somniatore/ObsidianWrapper](https://github.com/A-Somniatore/ObsidianWrapper)
+1. 💪 Opened PR [#1](https://github.com/A-Somniatore/.github/pull/1) in [A-Somniatore/.github](https://github.com/A-Somniatore/.github)
 2. ❗ Opened issue [#15](https://github.com/A-Somniatore/ObsidianWrapper/issues/15) in [A-Somniatore/ObsidianWrapper](https://github.com/A-Somniatore/ObsidianWrapper)
 3. 🎉 Merged PR [#1](https://github.com/GhazTools/FunctionTimer/pull/1) in [GhazTools/FunctionTimer](https://github.com/GhazTools/FunctionTimer)
 4. 🎉 Merged PR [#2](https://github.com/GhazTools/FunctionTimer/pull/2) in [GhazTools/FunctionTimer](https://github.com/GhazTools/FunctionTimer)
